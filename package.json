@@ -32,5 +32,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "fsevents@1": "1.2.13",
+    "cross-spawn@6": "6.0.10",
+    "cross-spawn@7": "7.1.2",
+    "websocket-driver": "0.8.3"
   }
 }
